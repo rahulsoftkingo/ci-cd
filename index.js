@@ -6,7 +6,7 @@ app.get("/",(req,res)=>
     req.json({status:"ok","message":"My name is Rahul Thapliyal"});
 })
 
-app.listen(3001,(err)=>
+app.listen(8264,(err)=>
 {
     try{
         console.log("Server running in 3001 port");

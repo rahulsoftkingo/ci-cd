@@ -16,4 +16,10 @@ jobs:
       name: Deply vis SSH
       user: appleboy/ssh-action@v1.0.3
       with:
-        host:
+        host: ${{secrets.SSH_HOST}}
+        username: root
+        key: ${{secrets.SSH_KEY}}
+        scripts:
+          cd /var/www/ci-cd
+          git pull origin main
+          npm run start
