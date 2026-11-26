@@ -3,7 +3,7 @@ const app=express();
 
 app.get("/",(req,res)=>
 {
-    req.json({status:"ok","message":"My name is Rahul Thapliyal"});
+    req.json({status:"ok","message":"My name is Saurabh Thapliyal"});
 })
 
 app.listen(8264,(err)=>
