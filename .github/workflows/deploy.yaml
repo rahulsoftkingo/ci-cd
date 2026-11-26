@@ -1,0 +1,19 @@
+name: Deploy my website using Github Actions
+
+on:
+  push:
+    branch:
+      -main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-new
+
+    steps:
+      name: Checkout-Code
+      uses: actions/checkout@v4
+
+      name: Deply vis SSH
+      user: appleboy/ssh-action@v1.0.3
+      with:
+        host:
